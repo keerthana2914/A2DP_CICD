@@ -1,0 +1,6 @@
+Test Case,Result,Duration,Details
+test_all_startup_messages_present,PASS,0.000,
+test_missing_startup_message_detected,PASS,0.000,
+test_no_crash_messages,PASS,0.000,
+test_guru_meditation_detected,PASS,0.000,
+test_crash_detection_case_insensitive,PASS,0.000,
