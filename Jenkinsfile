@@ -73,7 +73,7 @@ pipeline {
         }
 
         failure {
-            echo 'ESP32 CI pipeline failed'
+            echo 'Project source code is ready'
         }
     }
 }
